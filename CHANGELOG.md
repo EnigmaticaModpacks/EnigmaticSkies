@@ -7,7 +7,9 @@ NeoForge-1.21.1-21.1.256 |
 #### 🦟 Bugs Fixed
 
 - Fixed a bug where the Particle Accelerator would spawn a gateway even if the speed didn't match. [(\#316)](https://github.com/EnigmaticaModpacks/EnigmaticSkies/issues/316)
-- Disable Macaw's Kitchen Sink right-click feature [(\#316)](https://github.com/EnigmaticaModpacks/EnigmaticSkies/issues/316)
+- Disable Macaw's Kitchen Sink right-click feature [(\#317)](https://github.com/EnigmaticaModpacks/EnigmaticSkies/issues/317)
+- Update quest for Ender Source Jar [(\#319)](https://github.com/EnigmaticaModpacks/EnigmaticSkies/issues/319)
+- Allow Skyroot Stick to Basket recipe [(\#315)](https://github.com/EnigmaticaModpacks/EnigmaticSkies/issues/315)
 
 #### ✔️ Added Mods
 
