@@ -4,7 +4,7 @@ ServerEvents.recipes((event) => {
     const recipes = [
         {
             catalyst: { item: 'industrialforegoing:cyan_laser_lens' },
-            output: { fluid: 'enigmatica:briny_seawater', amount: 1000 },
+            output: { fluid: 'enigmatica:briny_seawater', amount: 16000 },
             rarity: [
                 {
                     dimension_filter: { blacklist: [], whitelist: [] },

@@ -398,7 +398,7 @@
 	# Default: 15
 	# Range: > 0
 	drikwingFamiliarSlowFallingSeconds = 15
-	#The chance for a blacksmith familiar to repair an item (by 2 durability) whenever stone is picked up. 1.0 = 100%, 0.0 = 0%.
+	#The chance per stone picked up for a blacksmith familiar to repair equipment by 2 durability. 1.0 = 100%, 0.0 = 0%.
 	# Default: 0.33
 	# Range: 0.0 ~ 1.7976931348623157E308
 	blacksmithFamiliarRepairChance = 0.33

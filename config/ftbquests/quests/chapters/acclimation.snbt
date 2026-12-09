@@ -52,8 +52,8 @@
 										color: {
 											b: 180
 											g: 25
-											id: "ars_nouveau:constant"
 											r: 255
+											type: "ars_nouveau:constant"
 										}
 										name: "Cloud Burst"
 										particleTimeline: {
@@ -84,8 +84,8 @@
 																		particleColor: {
 																			b: 229
 																			g: 215
-																			id: "ars_nouveau:constant"
 																			r: 173
+																			type: "ars_nouveau:constant"
 																		}
 																		tintDisabled: 0b
 																	}
@@ -115,6 +115,10 @@
 													}
 												}
 												flairEffect: {
+													motion: {
+														propMap: { }
+														type: "ars_nouveau:none"
+													}
 													particleOptions: {
 														properties: {
 															"ars_nouveau:particle_type": {
@@ -124,8 +128,8 @@
 																		particleColor: {
 																			b: 180
 																			g: 25
-																			id: "ars_nouveau:constant"
 																			r: 255
+																			type: "ars_nouveau:constant"
 																		}
 																		tintDisabled: 1b
 																	}
@@ -161,8 +165,8 @@
 																		particleColor: {
 																			b: 229
 																			g: 215
-																			id: "ars_nouveau:constant"
 																			r: 173
+																			type: "ars_nouveau:constant"
 																		}
 																		tintDisabled: 0b
 																	}
@@ -173,6 +177,10 @@
 													}
 												}
 												onSpawnEffect: {
+													motion: {
+														propMap: { }
+														type: "ars_nouveau:none"
+													}
 													particleOptions: {
 														properties: {
 															"ars_nouveau:particle_type": {
@@ -182,8 +190,8 @@
 																		particleColor: {
 																			b: 180
 																			g: 25
-																			id: "ars_nouveau:constant"
 																			r: 255
+																			type: "ars_nouveau:constant"
 																		}
 																		tintDisabled: 1b
 																	}
@@ -215,8 +223,8 @@
 																		particleColor: {
 																			b: 211
 																			g: 211
-																			id: "ars_nouveau:constant"
 																			r: 211
+																			type: "ars_nouveau:constant"
 																		}
 																		tintDisabled: 0b
 																	}
@@ -239,8 +247,8 @@
 																		particleColor: {
 																			b: 229
 																			g: 215
-																			id: "ars_nouveau:constant"
 																			r: 173
+																			type: "ars_nouveau:constant"
 																		}
 																		tintDisabled: 0b
 																	}
@@ -294,8 +302,8 @@
 										color: {
 											b: 180
 											g: 25
-											id: "ars_nouveau:constant"
 											r: 255
+											type: "ars_nouveau:constant"
 										}
 										name: "Brawndo"
 										particleTimeline: {
@@ -326,8 +334,8 @@
 																		particleColor: {
 																			b: 233
 																			g: 221
-																			id: "ars_nouveau:constant"
 																			r: 184
+																			type: "ars_nouveau:constant"
 																		}
 																		tintDisabled: 0b
 																	}
@@ -382,8 +390,8 @@
 										color: {
 											b: 180
 											g: 25
-											id: "ars_nouveau:constant"
 											r: 255
+											type: "ars_nouveau:constant"
 										}
 										name: "Angel Block"
 										particleTimeline: {
@@ -393,8 +401,8 @@
 														particleColor: {
 															b: 255
 															g: 255
-															id: "ars_nouveau:constant"
 															r: 50
+															type: "ars_nouveau:constant"
 														}
 														tintDisabled: 0b
 													}
@@ -428,8 +436,8 @@
 																		particleColor: {
 																			b: 229
 																			g: 215
-																			id: "ars_nouveau:constant"
 																			r: 173
+																			type: "ars_nouveau:constant"
 																		}
 																		tintDisabled: 0b
 																	}

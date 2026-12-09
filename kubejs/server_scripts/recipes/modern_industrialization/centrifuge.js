@@ -55,8 +55,8 @@ ServerEvents.recipes((event) => {
                 { fluid: 'industrialforegoing:sludge', amount: 250 }
             ],
             fluid_inputs: { fluid: 'enigmatica:briny_seawater', amount: 1000 },
-            eu: 128,
-            duration: 10,
+            eu: 16,
+            duration: 5,
             id: `${id_prefix}wastewater_from_briny_seawater`
         }
     ];
