@@ -3,3 +3,30 @@ override_vanilla_recipes = true
 enable_villager_trades = false
 enable_wandering_trader_trades = false
 generate_structure_loot = false
+override_lodestone_recipe = true
+override_brewing_stand_recipe = true
+override_comparator_recipe = true
+override_repeater_recipe = true
+override_glistering_melon_recipe = true
+generate_silver_ore = true
+silver_affects_undead = true
+enable_silver_smite = true
+# Default: 1.0
+# Range: 0.0 ~ 20.0
+silver_smite_damage = 1.0
+# Default: 1.0
+# Range: 0.0 ~ 20.0
+silver_arrow_smite_damage = 1.0
+enable_silver_thorns = true
+# Default: 0.2
+# Range: 0.0 ~ 1.0
+silver_thorns_chance = 0.2
+enable_silver_oxidation = true
+enable_create_spout_oxidation = true
+enable_silver_gear = true
+enable_mob_silver_equipment = true
+enable_silver_floor_damage = true
+undead_avoid_silver_light = true
+enable_silver_arrows = true
+enable_creative_tab = true
+enable_vanilla_creative_tabs = true

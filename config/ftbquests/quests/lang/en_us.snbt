@@ -2333,11 +2333,7 @@
 		""
 		"This will stretch your input materials, thus increasing efficiency and allowing your slower machines to keep up with demands. "
 	]
-	quest.4914692B607F8BE0.quest_desc: [
-		"The Ender Source Jar is ideal for cross dimensional Source Transport. "
-		""
-		"So, if you’ve set up a crazy mob spawner in The End, maybe consider using this and a Vitalic Sourcelink to bring back all that delicious Source."
-	]
+	quest.4914692B607F8BE0.quest_desc: ["The Ender Source Jar is ideal for cross dimensional Source Transport, such as into or out of a Planerium."]
 	quest.49968116FCB311B0.quest_desc: [
 		"A precious gem known for its hardness, &7Ruby&r has long been used as a bearing in precision machinery. "
 		""
