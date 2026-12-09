@@ -191,10 +191,12 @@
 			dependencies: ["5AD1A273F3714FAF"]
 			id: "4914692B607F8BE0"
 			rewards: [{
-				exclude_from_claim_all: true
-				id: "01033F85BF765EDE"
-				table_id: 1097567509703228045L
-				type: "loot"
+				id: "77ECB3DDE036C56E"
+				item: {
+					count: 1
+					id: "ars_nouveau:planarium"
+				}
+				type: "item"
 			}]
 			tasks: [{
 				id: "6E57C225504E6BF0"

@@ -362,6 +362,7 @@ ServerEvents.recipes((event) => {
         {
             filter: [
                 { id: 'farmersdelight:cutting_board' },
+                { id: 'farmersdelight:wooden_basket' },
                 { mod: 'crafting_on_a_stick' },
                 { mod: 'framedblocks' },
                 { mod: 'handcrafted' },
