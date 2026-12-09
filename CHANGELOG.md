@@ -1,8 +1,10 @@
 ### Enigmatic Skies 1.16.0
 
-NeoForge-1.21.1-21.1.256 |
+NeoForge-1.21.1-21.1.268 |
 
 #### ⭐ Improvements
+
+- Seawater is now cheaper to process and faster to drill for [(\#314)](https://github.com/EnigmaticaModpacks/EnigmaticSkies/issues/314)
 
 #### 🦟 Bugs Fixed
 
