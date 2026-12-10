@@ -138,6 +138,7 @@
 		enabled = true
 		#Leads can be tied to ropes
 		lead_knots = true
+		broken_by_arrows = true
 
 	[functional.jar]
 		enabled = true

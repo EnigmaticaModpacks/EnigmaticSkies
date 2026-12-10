@@ -93,13 +93,13 @@
     "curseForgeHash": 1987996700,
     "modrinthHash": "f9a58fa95780f4b045d30559c1fdaedaa7f0fba3"
   },
-  "amendments-1.21-2.3.5-neoforge.jar": {
-    "jarName": "amendments-1.21-2.3.5-neoforge.jar",
+  "amendments-1.21-2.3.6-neoforge.jar": {
+    "jarName": "amendments-1.21-2.3.6-neoforge.jar",
     "modId": "amendments",
     "name": "Amendments",
-    "version": "1.21-2.3.5",
-    "curseForgeHash": 766084350,
-    "modrinthHash": "977395998184616a90789bbdf2e5b5ab8c2e0b51"
+    "version": "1.21-2.3.6",
+    "curseForgeHash": 1859059075,
+    "modrinthHash": "c48dd5fccabf4089ac43767b5efc0575456c35d5"
   },
   "animalhatmod-1.2.0-neoforge-1.21.1.jar": {
     "jarName": "animalhatmod-1.2.0-neoforge-1.21.1.jar",
@@ -908,13 +908,13 @@
     "curseForgeHash": 658245505,
     "modrinthHash": "5c270f4674b769b713fd78da08640bb1f605065a"
   },
-  "ExtremeSoundMuffler-4.06_NeoForge-1.21.1.jar": {
-    "jarName": "ExtremeSoundMuffler-4.06_NeoForge-1.21.1.jar",
+  "ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar": {
+    "jarName": "ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
     "modId": "extremesoundmuffler",
     "name": "Extreme Sound Muffler",
-    "version": "4.06",
-    "curseForgeHash": 1316987171,
-    "modrinthHash": "5feb377e7d15f74281c939bc5a49bbdc08ce7b5f"
+    "version": "4.07",
+    "curseForgeHash": 3068382253,
+    "modrinthHash": "0d2e6049fd1e4c3ae298754cd9cd63a35682e9f2"
   },
   "factory_blocks-neoforge-1.4.0+mc1.21.1.jar": {
     "jarName": "factory_blocks-neoforge-1.4.0+mc1.21.1.jar",
@@ -1534,13 +1534,13 @@
     "curseForgeHash": 3191430449,
     "modrinthHash": "13fbaf958af07b2cc48ced3ec41b5139684b2332"
   },
-  "moonlight-1.21.1-3.9.3-neoforge.jar": {
-    "jarName": "moonlight-1.21.1-3.9.3-neoforge.jar",
+  "moonlight-1.21.1-3.9.4-neoforge.jar": {
+    "jarName": "moonlight-1.21.1-3.9.4-neoforge.jar",
     "modId": "moonlight",
     "name": "Moonlight Lib",
-    "version": "1.21.1-3.9.3",
-    "curseForgeHash": 3198670760,
-    "modrinthHash": "861af69e68d5dfbf3ea1fd62a36ef96bcfbf3244"
+    "version": "1.21.1-3.9.4",
+    "curseForgeHash": 2993574235,
+    "modrinthHash": "8766052578f0159305a8e99b88c2d2c888d2333d"
   },
   "morejs-neoforge-1.21.1-0.16.0.jar": {
     "jarName": "morejs-neoforge-1.21.1-0.16.0.jar",
@@ -1589,14 +1589,6 @@
     "version": "3.3.5",
     "curseForgeHash": 3564912334,
     "modrinthHash": "f8556c45619b21b95741f340b0eaea48f26b4a6b"
-  },
-  "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar": {
-    "jarName": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
-    "modId": "nochatreports",
-    "name": "No Chat Reports",
-    "version": "1.21.1-v2.9.1",
-    "curseForgeHash": 1237891864,
-    "modrinthHash": "9edfc7861277ff661141304dc8216f83eacdd9af"
   },
   "not_enough_glyphs-1.21.1-4.6.4.jar": {
     "jarName": "not_enough_glyphs-1.21.1-4.6.4.jar",
@@ -1838,13 +1830,13 @@
     "curseForgeHash": 3406860310,
     "modrinthHash": "f81480e1e058d64a9ccedf888490c889d7f18042"
   },
-  "showcaseitem-1.21.1-1.1.0.jar": {
-    "jarName": "showcaseitem-1.21.1-1.1.0.jar",
+  "showcaseitem-1.21.1-1.1.1.jar": {
+    "jarName": "showcaseitem-1.21.1-1.1.1.jar",
     "modId": "showcaseitem",
     "name": "Showcase Item",
-    "version": "1.21.1-1.1.0",
-    "curseForgeHash": 4038239080,
-    "modrinthHash": "3c002b0da441a752c83a2282730a1ce597a4018f"
+    "version": "1.21.1-1.1.1",
+    "curseForgeHash": 3191368054,
+    "modrinthHash": "3e91c5a16b87ae5bb92b72d72b6050f3de1dda9b"
   },
   "shrink-2.0.1.47-neoforge.jar": {
     "jarName": "shrink-2.0.1.47-neoforge.jar",
@@ -2022,13 +2014,13 @@
     "curseForgeHash": 1742916328,
     "modrinthHash": "4fac9472cbc61d8999591198030b747127934ef5"
   },
-  "supplementaries-1.21.1-4.1.4-neoforge.jar": {
-    "jarName": "supplementaries-1.21.1-4.1.4-neoforge.jar",
+  "supplementaries-1.21.1-4.1.5-neoforge.jar": {
+    "jarName": "supplementaries-1.21.1-4.1.5-neoforge.jar",
     "modId": "supplementaries",
     "name": "Supplementaries",
-    "version": "1.21.1-4.1.4",
-    "curseForgeHash": 1674906966,
-    "modrinthHash": "61932662ec2d95634a7685543a58b2cc99125e11"
+    "version": "1.21.1-4.1.5",
+    "curseForgeHash": 3948258866,
+    "modrinthHash": "c6f4f3915c8be64673d58e5915e097817a5aa708"
   },
   "sushigocrafting-1.21-0.6.7.jar": {
     "jarName": "sushigocrafting-1.21-0.6.7.jar",
