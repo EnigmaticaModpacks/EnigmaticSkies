@@ -17,6 +17,8 @@ NeoForge-1.21.1-21.1.268 |
 
 #### ❌ Removed Mods
 
+- [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports/files/5885735) (by [Aizistral](https://www.curseforge.com/members/Aizistral/projects))
+
 ---
 
 ### Enigmatic Skies 1.15.0
