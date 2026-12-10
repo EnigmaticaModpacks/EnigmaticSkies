@@ -7,13 +7,17 @@
   * [MezzConfig](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) (by [mezz](https://www.curseforge.com/members/mezz/projects))
   * [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) (by [isXander](https://www.curseforge.com/members/isXander/projects))
 
+### Removed
+
+  * [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) (by [Aizistral](https://www.curseforge.com/members/Aizistral/projects))
+
 ### Changed
 
   * [aaron-1.21.1-1.19.0-build.22.jar](https://www.curseforge.com/minecraft/mc-mods/aaron/files/8710909) -> [aaron-1.21.1-1.21.0-build.39.jar](https://www.curseforge.com/minecraft/mc-mods/aaron/files/8938021)
   * [accessories-neoforge-1.1.0-beta.53+1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/accessories/files/7583320) -> [accessories-neoforge-1.1.0-beta.54+1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/accessories/files/9216447)
   * [ae2importexportcard-1.21.1-1.5.0.jar](https://www.curseforge.com/minecraft/mc-mods/ae2-import-export-card/files/8033654) -> [ae2importexportcard-1.21.1-1.9.1.jar](https://www.curseforge.com/minecraft/mc-mods/ae2-import-export-card/files/8961599)
   * [AE2NetworkAnalyzer-1.21-2.1.5-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/ae2-network-analyser/files/7622554) -> [AE2NetworkAnalyzer-1.21-2.1.6-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/ae2-network-analyser/files/9845453)
-  * [amendments-1.21-2.1.8-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/amendments/files/8725092) -> [amendments-1.21-2.3.5-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/amendments/files/10047749)
+  * [amendments-1.21-2.1.8-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/amendments/files/8725092) -> [amendments-1.21-2.3.6-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/amendments/files/10172043)
   * [animalhatmod-1.1.1-neoforge-1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/animal-hats/files/7741235) -> [animalhatmod-1.2.0-neoforge-1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/animal-hats/files/9746849)
   * [Apotheosis-1.21.1-8.7.0.jar](https://www.curseforge.com/minecraft/mc-mods/apotheosis/files/8564919) -> [Apotheosis-1.21.1-8.9.0.jar](https://www.curseforge.com/minecraft/mc-mods/apotheosis/files/8993983)
   * [ApothicAttributes-1.21.1-2.10.1.jar](https://www.curseforge.com/minecraft/mc-mods/apothic-attributes/files/8502288) -> [ApothicAttributes-1.21.1-2.11.0.jar](https://www.curseforge.com/minecraft/mc-mods/apothic-attributes/files/9006294)
@@ -58,7 +62,7 @@
   * [enderio-8.2.11-beta.jar](https://www.curseforge.com/minecraft/mc-mods/ender-io/files/8192838) -> [enderio-8.2.14-beta.jar](https://www.curseforge.com/minecraft/mc-mods/ender-io/files/9636417)
   * [energymeter-neoforge-1.21.1-0.5.2.jar](https://www.curseforge.com/minecraft/mc-mods/energymeter/files/8622279) -> [energymeter-neoforge-1.21.1-0.6.0.jar](https://www.curseforge.com/minecraft/mc-mods/energymeter/files/9396087)
   * [extended-industrialization-1.16.2-1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/extended-industrialization/files/8708268) -> [extended-industrialization-1.16.5-1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/extended-industrialization/files/9403073)
-  * [ExtremeSoundMuffler-3.56_NeoForge-1.21.jar](https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler/files/7895926) -> [ExtremeSoundMuffler-4.06_NeoForge-1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler/files/10140706)
+  * [ExtremeSoundMuffler-3.56_NeoForge-1.21.jar](https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler/files/7895926) -> [ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler/files/10188149)
   * [FarmersDelight-1.21.1-1.3.3.jar](https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/8672744) -> [FarmersDelight-1.21.1-1.3.4.jar](https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/8765184)
   * [findme-3.3.4-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/findme/files/7069312) -> [findme-3.3.5-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/findme/files/9617696)
   * [FramedBlocks-10.6.1.jar](https://www.curseforge.com/minecraft/mc-mods/framedblocks/files/8349218) -> [FramedBlocks-10.6.3.jar](https://www.curseforge.com/minecraft/mc-mods/framedblocks/files/9137677)
@@ -94,7 +98,7 @@
   * [modernfix-neoforge-5.27.20+mc1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/modernfix/files/8459650) -> [modernfix-neoforge-5.28.0-mc1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/modernfix/files/9861439)
   * [modonomicon-1.21.1-neoforge-1.120.4.jar](https://www.curseforge.com/minecraft/mc-mods/modonomicon/files/8532346) -> [modonomicon-1.21.1-neoforge-1.123.3.jar](https://www.curseforge.com/minecraft/mc-mods/modonomicon/files/10095804)
   * [modular-routers-13.2.7+mc1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/modular-routers/files/8478801) -> [modular-routers-13.2.7+mc1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/modular-routers/files/9119568)
-  * [moonlight-1.21.1-3.5.0-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/selene/files/8717661) -> [moonlight-1.21.1-3.9.3-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/selene/files/10089577)
+  * [moonlight-1.21.1-3.5.0-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/selene/files/8717661) -> [moonlight-1.21.1-3.9.4-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/selene/files/10183502)
   * [NaturesAura-41.9.jar](https://www.curseforge.com/minecraft/mc-mods/natures-aura/files/6948833) -> [NaturesAura-41.10.jar](https://www.curseforge.com/minecraft/mc-mods/natures-aura/files/8809415)
   * [neruina-3.3.3+1.21.1-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/neruina/files/8451084) -> [neruina-3.3.5+1.21.1-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/neruina/files/9220575)
   * [not_enough_glyphs-1.21.1-4.6.1.jar](https://www.curseforge.com/minecraft/mc-mods/not-enough-glyphs/files/8305680) -> [not_enough_glyphs-1.21.1-4.6.4.jar](https://www.curseforge.com/minecraft/mc-mods/not-enough-glyphs/files/9812830)
@@ -110,6 +114,7 @@
   * [Replication-1.21.1-1.2.7.jar](https://www.curseforge.com/minecraft/mc-mods/replication/files/7662870) -> [Replication-1.21.1-1.2.8.jar](https://www.curseforge.com/minecraft/mc-mods/replication/files/9629335)
   * [rightclickharvest-neoforge-4.6.1+1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/rightclickharvest/files/7508749) -> [rightclickharvest-neoforge-4.7.2-1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/rightclickharvest/files/9750983)
   * [smoothchunk-1.21-4.1.jar](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save/files/6296628) -> [smoothchunk-1.21-4.4.jar](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save/files/9255092)
+  * [showcaseitem-1.21.1-1.1.0.jar](https://www.curseforge.com/minecraft/mc-mods/showcase-item/files/6426184) -> [showcaseitem-1.21.1-1.1.1.jar](https://www.curseforge.com/minecraft/mc-mods/showcase-item/files/10200566)
   * [SignPlates-NeoForge-1.21.1-1.1.2.jar](https://www.curseforge.com/minecraft/mc-mods/sign-plates-letters-symbols/files/8175647) -> [SignPlates-NeoForge-1.21.1-v1.2.1.jar](https://www.curseforge.com/minecraft/mc-mods/sign-plates-letters-symbols/files/9342317)
   * [sophisticatedbackpacks-1.21.1-3.25.78.2107.jar](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks/files/8687841) -> [sophisticatedbackpacks-1.21.1-3.26.26.2281.jar](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks/files/10158223)
   * [sophisticatedbackpackscreateintegration-1.21.1-0.1.8.134.jar](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration/files/8398818) -> [sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration/files/9151543)
@@ -121,7 +126,7 @@
   * [structureessentials-1.21.1-5.0.jar](https://www.curseforge.com/minecraft/mc-mods/structure-essentials-forge-fabric/files/7962596) -> [structureessentials-1.21.1-5.2.jar](https://www.curseforge.com/minecraft/mc-mods/structure-essentials-forge-fabric/files/10089600)
   * [structure_layout_optimizer-neoforge-1.0.12.jar](https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer/files/7439136) -> [structure_layout_optimizer-neoforge-1.0.13.jar](https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer/files/9619387)
   * [supermartijn642corelib-1.1.24-neoforge-mc1.21.jar](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib/files/8623666) -> [supermartijn642corelib-1.1.27-neoforge-mc1.21.jar](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib/files/10099424)
-  * [supplementaries-1.21.1-3.9.3-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/supplementaries/files/8725022) -> [supplementaries-1.21.1-4.1.4-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/supplementaries/files/9724360)
+  * [supplementaries-1.21.1-3.9.3-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/supplementaries/files/8725022) -> [supplementaries-1.21.1-4.1.5-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/supplementaries/files/10186791)
   * [sushigocrafting-1.21-0.6.5.jar](https://www.curseforge.com/minecraft/mc-mods/sushigocrafting/files/6626716) -> [sushigocrafting-1.21-0.6.7.jar](https://www.curseforge.com/minecraft/mc-mods/sushigocrafting/files/9341475)
   * [tesseract-api-neoforge-1.12.16-1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/tesseract-api-neoforge/files/8708086) -> [tesseract-api-neoforge-1.12.24-1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/tesseract-api-neoforge/files/10052771)
   * [the_bumblezone-7.15.3+1.21.1-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge/files/8548224) -> [the_bumblezone-7.20.2-1.21.1-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge/files/9947061)
