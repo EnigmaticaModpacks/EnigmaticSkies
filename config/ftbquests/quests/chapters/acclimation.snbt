@@ -1228,15 +1228,25 @@
 			}
 			id: "6B12B01C7B8713C6"
 			min_width: 300
-			rewards: [{
-				count: 8
-				id: "0BF8AF5FBB9A8EF5"
-				item: {
-					count: 1
-					id: "modern_industrialization:yellow_fluid_pipe"
+			rewards: [
+				{
+					count: 8
+					id: "0BF8AF5FBB9A8EF5"
+					item: {
+						count: 1
+						id: "modern_industrialization:yellow_fluid_pipe"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "4CB14FD7F3358F39"
+					item: {
+						count: 1
+						id: "modern_industrialization:wrench"
+					}
+					type: "item"
+				}
+			]
 			shape: "octagon"
 			tasks: [{
 				id: "57C33B7F7AB58D30"
