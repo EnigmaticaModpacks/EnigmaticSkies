@@ -3402,7 +3402,7 @@
 		"To configure the &7Decrepit Boiler&r with a &7Wrench&r:"
 		""
 		" • Holding the provided &7Wrench&r, Sneak + Right Click the "
-		"   front of the &7Boiler&r on the side facing the Hearth. "
+		"   front of the &7Boiler&r on the side facing the &7Hearth&r. "
 		"   This sets the output side."
 		""
 		" • Open the &7Boiler's GUI&r and click the &7Fluid Auto-Eject&r "
