@@ -1218,5 +1218,42 @@
 			x: 4.0d
 			y: -5.5d
 		}
+		{
+			dependencies: ["130A2701B96A941D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "pneumaticcraft:textures/gui/icon/gui_warning.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6B12B01C7B8713C6"
+			min_width: 300
+			rewards: [
+				{
+					count: 8
+					id: "0BF8AF5FBB9A8EF5"
+					item: {
+						count: 1
+						id: "modern_industrialization:yellow_fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "4CB14FD7F3358F39"
+					item: {
+						count: 1
+						id: "modern_industrialization:wrench"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				id: "57C33B7F7AB58D30"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -12.0d
+		}
 	]
 }
