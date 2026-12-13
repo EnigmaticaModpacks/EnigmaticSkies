@@ -14,7 +14,7 @@ A quest has been added to help updating players through this process.
 
 #### 🦟 Bugs Fixed
 
-- The Decrepit Boiler on the starting island is now configured to send Steam to the Hearth.
+- The Decrepit Boiler on the starting island is now configured to send Steam to the Hearth. [(\#324)](https://github.com/EnigmaticaModpacks/EnigmaticSkies/pull/324)
 
 #### ✔️ Added Mods
 
