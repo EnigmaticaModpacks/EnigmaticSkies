@@ -1222,7 +1222,7 @@
 			dependencies: ["130A2701B96A941D"]
 			icon: {
 				components: {
-					"ftbquests:icon": "sign_plates:block/symbols/stop"
+					"ftbquests:icon": "pneumaticcraft:textures/gui/icon/gui_warning.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
