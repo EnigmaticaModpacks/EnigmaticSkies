@@ -1,3 +1,27 @@
+### Enigmatic Skies 1.16.1
+
+NeoForge-1.21.1-21.1.268
+
+#### ⚠️Important Note
+
+For existing worlds that are still in the early stages using the starting Decrepit Boiler, it is important that you check your boiler following this update.
+
+Previously, the Decrepit Boiler would auto output to adjacent inventories, meaning it would feed the Hearth automatically. Now it works like other Modern Industrialization machines and only outputs to the configured side.
+
+A quest has been added to help updating players through this process.
+
+#### ⭐ Improvements
+
+#### 🦟 Bugs Fixed
+
+- The Decrepit Boiler on the starting island is now configured to send Steam to the Hearth.
+
+#### ✔️ Added Mods
+
+#### ❌ Removed Mods
+
+---
+
 ### Enigmatic Skies 1.16.0
 
 NeoForge-1.21.1-21.1.268 | [Mod Updates](https://github.com/EnigmaticaModpacks/EnigmaticSkies/blob/main/changelogs/changelog_mods_1.16.0.md) | [Modlist](https://github.com/EnigmaticaModpacks/EnigmaticSkies/blob/main/changelogs/modlist_1.16.0.md)
