@@ -1,4 +1,4 @@
-## EnigmaticSkies - 1.16.0
+## EnigmaticSkies - 1.16.1
 
   * [aaron-1.21.1-1.21.0-build.39.jar](https://www.curseforge.com/minecraft/mc-mods/aaron/files/8938021) (by [aaronhowser1](https://www.curseforge.com/members/aaronhowser1/projects))
   * [accelerated-decay-neoforge-21.0.0.jar](https://www.curseforge.com/minecraft/mc-mods/accelerated-decay/files/5433036) (by [ErrorMikey](https://www.curseforge.com/members/ErrorMikey/projects))
