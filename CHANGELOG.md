@@ -1,6 +1,7 @@
 ### Enigmatic Skies 1.16.1
 
-NeoForge-1.21.1-21.1.268
+
+NeoForge-1.21.1-21.1.268 | [Mod Updates](https://github.com/EnigmaticaModpacks/EnigmaticSkies/blob/main/changelogs/changelog_mods_1.16.1.md) | [Modlist](https://github.com/EnigmaticaModpacks/EnigmaticSkies/blob/main/changelogs/modlist_1.16.1.md)
 
 #### ⚠️Important Note
 
